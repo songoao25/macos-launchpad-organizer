@@ -1,5 +1,7 @@
 # macOS Launchpad Organizer
 
+**English** | [**中文**](README.zh-CN.md)
+
 [![Validate](https://github.com/songoao25/macos-launchpad-organizer/actions/workflows/validate.yml/badge.svg)](https://github.com/songoao25/macos-launchpad-organizer/actions/workflows/validate.yml)
 [![Release](https://img.shields.io/github/v/release/songoao25/macos-launchpad-organizer?display_name=tag)](https://github.com/songoao25/macos-launchpad-organizer/releases)
 [![License](https://img.shields.io/github/license/songoao25/macos-launchpad-organizer)](LICENSE)
