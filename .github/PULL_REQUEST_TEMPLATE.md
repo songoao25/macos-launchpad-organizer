@@ -1,9 +1,25 @@
-## Summary
+## User-visible change
 
-Describe the change and why it is needed.
+<!-- What is different for the user after this change? For purely internal work, write
+     "no user-visible change" and say why. -->
 
-## Validation
+## What was verified
 
-- [ ] `ruby tests/run.rb` passes
-- [ ] I did not add a real Launchpad export, database, app list, screenshot, log, or personal path
-- [ ] I updated compatibility or release documentation if behavior changed
+<!-- Commands run, environment, and the key output. Paste it. -->
+
+## What was NOT verified
+
+<!-- Coverage you could not reach, and why. Write "none" only when that is true. -->
+
+## Impact and rollback
+
+<!-- Who or what can break, and how to get back to the previous version. -->
+
+## Checklist
+
+- [ ] The branch contains only this change, no unrelated files
+- [ ] Commit messages follow Conventional Commits (`fix` / `feat` / `ci` / `docs` / `chore` …)
+- [ ] The full test suite passes locally
+- [ ] README / docs still match the implementation
+- [ ] The staged diff and new files were scanned for secrets, local paths, and real data
+- [ ] Related issue referenced (if any)
