@@ -1,5 +1,7 @@
 # macOS Launchpad Organizer
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 [**English**](README.md) | **中文**
 
 [![Validate](https://github.com/songoao25/macos-launchpad-organizer/actions/workflows/validate.yml/badge.svg)](https://github.com/songoao25/macos-launchpad-organizer/actions/workflows/validate.yml)
@@ -117,5 +119,7 @@ ruby tests/run.rb
 - [变更记录](CHANGELOG.md)
 
 ## 许可
+
+本项目及作者个人全部开源项目均采用 [MITNC-1.0（MIT + No Claude）](LICENSE) 许可证。
 
 [MIT](LICENSE)

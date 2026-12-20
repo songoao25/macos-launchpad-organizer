@@ -1,5 +1,7 @@
 # macOS Launchpad Organizer
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 **English** | [**中文**](README.zh-CN.md)
 
 [![Validate](https://github.com/songoao25/macos-launchpad-organizer/actions/workflows/validate.yml/badge.svg)](https://github.com/songoao25/macos-launchpad-organizer/actions/workflows/validate.yml)
@@ -110,5 +112,7 @@ Follow the [release checklist](docs/RELEASING.md) and enable private vulnerabili
 - [Changelog](CHANGELOG.md)
 
 ## License
+
+This project, like all of the author's open-source projects, is licensed under [MITNC-1.0 (MIT + No Claude)](LICENSE).
 
 [MIT](LICENSE)
