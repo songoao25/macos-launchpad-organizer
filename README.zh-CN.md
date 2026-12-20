@@ -1,13 +1,17 @@
 # macOS Launchpad Organizer
 
 [![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/songoao25/macos-launchpad-organizer)](https://github.com/songoao25/macos-launchpad-organizer/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/songoao25/macos-launchpad-organizer)](https://github.com/songoao25/macos-launchpad-organizer/forks)
+[![Last commit](https://img.shields.io/github/last-commit/songoao25/macos-launchpad-organizer)](https://github.com/songoao25/macos-launchpad-organizer/commits)
+[![Issues](https://img.shields.io/github/issues/songoao25/macos-launchpad-organizer)](https://github.com/songoao25/macos-launchpad-organizer/issues)
+
+[English](README.md) | **简体中文**
 
 [**English**](README.md) | **中文**
 
 [![Validate](https://github.com/songoao25/macos-launchpad-organizer/actions/workflows/validate.yml/badge.svg)](https://github.com/songoao25/macos-launchpad-organizer/actions/workflows/validate.yml)
 [![Release](https://img.shields.io/github/v/release/songoao25/macos-launchpad-organizer?display_name=tag)](https://github.com/songoao25/macos-launchpad-organizer/releases)
-[![License](https://img.shields.io/github/license/songoao25/macos-launchpad-organizer)](LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/songoao25/macos-launchpad-organizer)](https://github.com/songoao25/macos-launchpad-organizer/commits/main)
 [![Codex skill](https://img.shields.io/badge/Codex-skill-412991)](SKILL.md)
 
 一个用于**规划与校验**的 Codex 技能，安全地批量整理 **macOS 原生 Launchpad（启动台）**。
