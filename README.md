@@ -8,8 +8,6 @@
 
 **English** | [简体中文](README.zh-CN.md)
 
-**English** | [**中文**](README.zh-CN.md)
-
 [![Validate](https://github.com/songoao25/macos-launchpad-organizer/actions/workflows/validate.yml/badge.svg)](https://github.com/songoao25/macos-launchpad-organizer/actions/workflows/validate.yml)
 [![Release](https://img.shields.io/github/v/release/songoao25/macos-launchpad-organizer?display_name=tag)](https://github.com/songoao25/macos-launchpad-organizer/releases)
 [![Codex skill](https://img.shields.io/badge/Codex-skill-412991)](SKILL.md)
@@ -119,4 +117,4 @@ Follow the [release checklist](docs/RELEASING.md) and enable private vulnerabili
 
 This project, like all of the author's open-source projects, is licensed under [MITNC-1.0 (MIT + No Claude)](LICENSE).
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
