@@ -8,8 +8,6 @@
 
 [English](README.md) | **简体中文**
 
-[**English**](README.md) | **中文**
-
 [![Validate](https://github.com/songoao25/macos-launchpad-organizer/actions/workflows/validate.yml/badge.svg)](https://github.com/songoao25/macos-launchpad-organizer/actions/workflows/validate.yml)
 [![Release](https://img.shields.io/github/v/release/songoao25/macos-launchpad-organizer?display_name=tag)](https://github.com/songoao25/macos-launchpad-organizer/releases)
 [![Codex skill](https://img.shields.io/badge/Codex-skill-412991)](SKILL.md)
@@ -126,4 +124,4 @@ ruby tests/run.rb
 
 本项目及作者个人全部开源项目均采用 [MITNC-1.0（MIT + No Claude）](LICENSE) 许可证。
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
